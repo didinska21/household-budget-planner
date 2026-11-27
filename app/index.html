@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173f35">
+  <meta name="description" content="A calmer way to plan your household budget. Explore spending, make a monthly plan, and grow your savings with the Alvarez family example.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>RUMAH TANGGA — Household Budget Planner</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./data.js"></script>
+  <script defer src="./charts.js"></script>
+  <script defer src="./guides.js"></script>
+  <script defer src="./views.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/" aria-label="Rumah Tangga overview">
+        <svg class="brand-mark" viewBox="0 0 40 42" aria-hidden="true"><path d="M5 19 20 6l15 13v18H5Z"/><path d="M14 37V24h12v13M20 0v4M2 8l4 4M38 8l-4 4"/><path class="brand-leaf" d="M20 17c-7 0-8-7-8-7 7 0 8 7 8 7Zm0 0c7 0 8-7 8-7-7 0-8 7-8 7Z"/></svg>
+        <span><strong>RUMAH TANGGA</strong><small>Household Budget Planner</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#/" data-route="overview">Overview</a>
+        <a href="#/budget" data-route="budget"><span class="nav-desktop">Monthly budget</span><span class="nav-mobile">Budget</span></a>
+        <a href="#/expenses" data-route="expenses">Expenses</a>
+        <a href="#/goals" data-route="goals"><span class="nav-desktop">Savings goals</span><span class="nav-mobile">Goals</span></a>
+        <a href="#/guides" data-route="guides"><span class="nav-desktop">Tips & guides</span><span class="nav-mobile">Guides</span></a>
+      </nav>
+      <div class="household-badge"><span class="avatar">AA</span><span>The Alvarez family<small>A little better, together.</small></span></div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="site-footer"><span><span class="status-dot"></span> Example household — the Alvarez family</span><span>USD · Interactive example · Changes reset on refresh</span><span class="footer-signature">Built for everyday life.</span></footer>
+  <dialog id="editor" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="no-script">Please enable JavaScript to explore this interactive household planner.</p></noscript>
+</body>
+</html>
